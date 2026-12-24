@@ -1,0 +1,13 @@
+PS C:\Users\Lenovo\github-final-project> curl.exe -L "https://api.github.com/repos/KrupalDusane/github-final-project/pulls?state=all"
+
+
+"number": 1,
+"state": "open",
+"title": "Fix typo in README footer",
+"head": {
+  "ref": "bug-fix-typo",
+  "repo": {
+    "full_name": "KrupalDusane/github-final-project",
+    "fork": true
+  }
+}
